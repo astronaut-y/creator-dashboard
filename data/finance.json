@@ -1,39 +1,25 @@
 {
-  "updated_at": "2026-11-29 14:59:01",
+  "updated_at": "2026-11-30 04:43:20",
   "indexes": [
     {
       "name": "上证指数",
-      "value": "3606.4868",
-      "change": 3.73
+      "value": "3655.3123",
+      "change": 1.35
     },
     {
       "name": "深证成指",
-      "value": "10814.02",
-      "change": 7.24
+      "value": "11067.00",
+      "change": 2.34
     },
     {
       "name": "创业板指",
-      "value": "2443.96",
-      "change": 11.61
+      "value": "2511.72",
+      "change": 2.77
     }
   ],
   "funds": [
     {
-      "code": "270042",
-      "name": "",
-      "nav": "--",
-      "change": 0,
-      "time": ""
-    },
-    {
       "code": "005827",
-      "name": "",
-      "nav": "--",
-      "change": 0,
-      "time": ""
-    },
-    {
-      "code": "161725",
       "name": "",
       "nav": "--",
       "change": 0,
@@ -47,7 +33,21 @@
       "time": ""
     },
     {
+      "code": "161725",
+      "name": "",
+      "nav": "--",
+      "change": 0,
+      "time": ""
+    },
+    {
       "code": "320007",
+      "name": "",
+      "nav": "--",
+      "change": 0,
+      "time": ""
+    },
+    {
+      "code": "270042",
       "name": "",
       "nav": "--",
       "change": 0,
